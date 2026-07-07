@@ -1,0 +1,51 @@
+id,name,description,price,stock,category
+A1F9C2E7-9B3D-4F21-8A12-DF01A1C10001,Wireless Mouse,Ergonomic wireless mouse with adjustable DPI,29.99,150,Electronics
+B2D7A4F1-3C8E-4A11-9F22-AB02B2C20002,Mechanical Keyboard,Backlit mechanical keyboard with blue switches,89.50,80,Electronics
+C3E8B5D2-4D9F-4B31-7C33-CD03C3D30003,Coffee Mug,Ceramic mug with heat-resistant coating,12.00,300,Home & Kitchen
+D4F1C6A3-5E1A-4C41-6D44-EF04D4E40004,Running Shoes,Lightweight running shoes with breathable mesh,120.00,45,Sports
+E5A2D7B4-6F2B-4D51-5E55-FG05E5F50005,Notebook,A5 ruled notebook with 200 pages,4.50,500,Stationery
+F6B3E8C5-7A3C-4E61-4F66-HI06F6G60006,LED Desk Lamp,Adjustable LED lamp with touch controls,35.75,60,Home & Kitchen
+G7C4F9D6-8B4D-4F71-3G77-IJ07G7H70007,USB-C Cable,1-meter fast-charging USB-C cable,9.99,400,Accessories
+H8D5A1E7-9C5E-4G81-2H88-JK08H8I80008,Water Bottle,Stainless steel insulated water bottle,25.00,200,Sports
+I9E6B2F8-1D6F-4H91-1I99-KL09I9J90009,Bluetooth Speaker,Portable speaker with deep bass,55.00,90,Electronics
+J1F7C3A9-2E7A-4I01-0J11-LM10J1K10010,Office Chair,Ergonomic chair with lumbar support,249.00,20,Furniture
+K2A8D4B1-3F8B-4J11-9K22-MN11K2L20011,Table Lamp,Classic lamp with fabric shade,45.00,75,Home & Kitchen
+L3B9E5C2-4G9C-4K21-8L33-NO12L3M30012,Smartwatch,Fitness smartwatch with heart-rate monitor,199.99,50,Electronics
+M4C1F6D3-5H1D-4L31-7M44-OP13M4N40013,Desk Organizer,Wooden desk organizer with compartments,22.00,120,Stationery
+N5D2A7E4-6I2E-4M41-6N55-PQ14N5O50014,Backpack,Water-resistant backpack with laptop sleeve,65.00,85,Bags
+O6E3B8F5-7J3F-4N51-5O66-QR15O6P60015,Power Bank,10000mAh portable charger,39.99,140,Electronics
+P7F4C9A6-8K4G-4O61-4P77-RS16P7Q70016,Pen Set,Premium ballpoint pen set,15.00,300,Stationery
+Q8A5D1B7-9L5H-4P71-3Q88-ST17Q8R80017,Headphones,Over-ear noise-cancelling headphones,129.00,60,Electronics
+R9B6E2C8-1M6I-4Q81-2R99-TU18R9S90018,Smart LED Bulb,WiFi-enabled smart bulb with RGB,19.99,250,Home & Kitchen
+S1C7F3D9-2N7J-4R91-1S11-UV19S1T10019,Portable Fan,Rechargeable mini desk fan,18.50,180,Home Appliances
+T2D8A4E1-3O8K-4S01-0T22-VW20T2U20020,Electric Kettle,1.7L stainless steel kettle,34.00,90,Home Appliances
+U3E9B5F2-4P9L-4T11-9U33-WX21U3V30021,Travel Pillow,Memory foam neck pillow,25.00,110,Travel
+V4F1C6A3-5Q1M-4U21-8V44-XY22V4W40022,Yoga Mat,Non-slip yoga mat,30.00,130,Sports
+W5A2D7B4-6R2N-4V31-7W55-YZ23W5X50023,Hand Blender,2-speed immersion blender,45.00,70,Home Appliances
+X6B3E8C5-7S3O-4W41-6X66-ZA24X6Y60024,Desk Clock,Minimalist analog desk clock,20.00,95,Home & Kitchen
+Y7C4F9D6-8T4P-4X51-5Y77-AB25Y7Z70025,Phone Stand,Adjustable aluminum phone stand,12.99,260,Accessories
+Z8D5A1E7-9U5Q-4Y61-4Z88-BC26Z8A80026,Wireless Charger,Fast wireless charging pad,29.00,140,Electronics
+A9E6B2F8-1V6R-4Z71-3A99-CD27A9B90027,Camera Tripod,Lightweight aluminum tripod,49.00,55,Photography
+B1F7C3A9-2W7S-4A81-2B11-DE28B1C10028,Electric Toothbrush,Rechargeable toothbrush with timer,79.00,100,Personal Care
+C2A8D4B1-3X8T-4B91-1C22-EF29C2D20029,Hair Dryer,1200W compact hair dryer,35.00,85,Personal Care
+D3B9E5C2-4Y9U-4C01-0D33-FG30D3E30030,Water Filter,Activated carbon water filter jug,32.00,60,Home Appliances
+E4C1F6D3-5Z1V-4D11-9E44,HG31E4F40031,Stapler,Heavy-duty office stapler,14.00,200,Stationery
+F5D2A7E4-6A2W-4E21-8F55-IJ32F5G50032,Gaming Mouse Pad,Extended anti-slip mouse pad,22.00,150,Gaming
+G6E3B8F5-7B3X-4F31-7G66-JK33G6H60033,Mini Projector,Portable LED projector,120.00,40,Electronics
+H7F4C9A6-8C4Y-4G41-6H77-KL34H7I70034,Kitchen Scale,Digital kitchen weighing scale,19.00,130,Home Appliances
+I8A5D1B7-9D5Z-4H51-5I88-LM35I8J80035,USB Hub,4-port USB 3.0 hub,17.99,210,Accessories
+J9B6E2C8-1E6A-4I61-4J99-NO36J9K90036,Wireless Earbuds,Bluetooth earbuds with mic,59.00,120,Electronics
+K1C7F3D9-2F7B-4J71-3K11-OP37K1L10037,Notebook Stand,Adjustable laptop stand,39.00,140,Accessories
+L2D8A4E1-3G8C-4K81-2L22-PQ38L2M20038,Desk Shelf,2-tier wooden desk shelf,28.00,75,Home & Kitchen
+M3E9B5F2-4H9D-4L91-1M33-QR39M3N30039,Floor Mat,Anti-slip floor mat,18.00,160,Home & Kitchen
+N4F1C6A3-5I1E-4M01-0N44-RS40N4O40040,Keychain,Metal keychain with engraving,6.00,500,Accessories
+O5A2D7B4-6J2F-4N11-9O55-ST41O5P50041,Desk Fan,USB-powered mini fan,14.99,190,Home Appliances
+P6B3E8C5-7K3G-4O21-8P66-TU42P6Q60042,Wall Clock,Silent sweep wall clock,25.00,80,Home & Kitchen
+Q7C4F9D6-8L4H-4P31-7Q77-UV43Q7R70043,Flashlight,Rechargeable LED flashlight,29.00,140,Outdoor
+R8D5A1E7-9M5I-4Q41-6R88-VW44R8S80044,Camping Stove,Portable gas camping stove,49.00,35,Outdoor
+S9E6B2F8-1N6J-4R51-5S99-WX45S9T90045,Tool Kit,24-piece household tool kit,39.00,90,Hardware
+T1F7C3A9-2O7K-4S61-4T11-XY46T1U10046,Extension Cord,5-meter heavy-duty extension cord,22.00,110,Hardware
+U2A8D4B1-3P8L-4T71-3U22-YZ47U2V20047,Shower Head,High-pressure shower head,27.00,70,Bathroom
+V3B9E5C2-4Q9M-4U81-2V33-ZA48V3W30048,Soap Dispenser,Automatic touchless dispenser,34.00,65,Bathroom
+W4C1F6D3-5R1N-4V91-1W44-AB49W4X40049,Air Purifier,HEPA filter air purifier,149.00,30,Home Appliances
+X5D2A7E4-6S2O-4W01-0X55-BC50X5Y50050,Scented Candle,Lavender aromatherapy candle,16.00,200,Home & Kitchen

@@ -1,0 +1,3 @@
+destinations='[{"name":"S4HANA","url":"https://S4HANA.dest","proxyHost":"http://127.0.0.1","proxyPort":"8887"}]'
+cds_requires='{"ZRFM_MANAGE_SALES_ORDERS_SRV1":{"impl":"@sap/cds/srv/remote-service.js","external":true,"kind":"odata-v2","model":"srv/external/ZRFM_MANAGE_SALES_ORDERS_SRV1","credentials":{"destination":"S4HANA","path":"/sap/opu/odata/sap/RFM_MANAGE_SALES_ORDERS_SRV"}},"auth":{"strategy":"dummy","kind":"dummy"},"messaging":{"kind":"local-messaging"}}'
+VCAP_SERVICES='{}'
