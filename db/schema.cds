@@ -1,3 +1,4 @@
+using { ZAPI_INBOUND_DELIVERY_SRV1 } from '../srv/external/ZAPI_INBOUND_DELIVERY_SRV1.cds'; 
 using { ZRFM_MANAGE_SALES_ORDERS_SRV1 } from '../srv/external/ZRFM_MANAGE_SALES_ORDERS_SRV1.cds'; 
 namespace my.bookshop;
 

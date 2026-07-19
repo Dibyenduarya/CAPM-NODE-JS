@@ -1,0 +1,31 @@
+@host = http://localhost:4004
+
+### Get all products
+GET {{host}}/odata/v4/product/Products
+Accept: application/json
+
+###
+
+### Get products by category
+GET {{host}}/odata/v4/product/getProductByCategory(category='Electronics')
+Accept: application/json
+
+###
+
+### Create Product
+POST {{host}}/odata/v4/product/createProduct
+Content-Type: application/json
+
+{
+  "name": "Laptop",
+  "description": "Dell Latitude",
+  "stock": 10,
+  "category": "Electronics",
+  "price": 85000.50
+}
+
+###
+
+### Check Inserted Product
+GET {{host}}/odata/v4/product/Products 
+Accept: application/json
